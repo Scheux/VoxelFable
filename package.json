@@ -1,0 +1,19 @@
+{
+  "name": "voxelfable",
+  "version": "1.0.0",
+  "description": "A modern voxel sandbox survival game — procedural worlds, survival mechanics, crafting, mobs, weather, and multiplayer.",
+  "type": "module",
+  "scripts": {
+    "start": "npx -y serve -l 8080 .",
+    "server": "node server.js",
+    "test": "node test/smoke.mjs && node test/server-test.mjs",
+    "test:browser": "node test/browser-test.mjs"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}

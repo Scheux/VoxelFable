@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "PowerShell(node test/smoke.mjs)",
+      "PowerShell(npm install *)"
+    ]
+  }
+}
